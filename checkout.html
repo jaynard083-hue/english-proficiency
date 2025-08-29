@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Checkout — Pay via GCash</title>
+  <meta name="description" content="Pay securely via GCash and receive your eBook instantly after verification.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.ico">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="index.html">BossTalk<span>English</span></a>
+    <nav class="nav-links">
+      <a href="index.html#benefits">Benefits</a>
+      <a href="index.html#inside">Inside</a>
+      <a class="btn btn-ghost" href="checkout.html">Buy Now — ₱440</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">◐</button>
+  </header>
+
+  <main class="wrap">
+    <section class="card glass">
+      <h1>Checkout</h1>
+      <p class="lead">Send <strong>₱440</strong> via GCash, then submit the form with your payment proof. Once verified, you’ll get the download link automatically.</p>
+
+      <div class="checkout-grid">
+        <div class="card">
+          <h2 class="small">1) Send payment</h2>
+          <div class="gcash-box">
+            <div class="gcash-row">
+              <div>
+                <div class="tiny-label">GCash Name</div>
+                <div class="mono">Jaynard Joshua Bugal</div>
+              </div>
+              <div>
+                <div class="tiny-label">GCash Number</div>
+                <div class="mono" id="gcashNumber">09919125698</div>
+              </div>
+              <button class="btn btn-ghost" data-copy="#gcashNumber">Copy</button>
+            </div>
+            <img class="qr" src="assets/gcash-qr.png" alt="GCash QR code to pay ₱440">
+          </div>
+          <ul class="mini">
+            <li>Amount: <strong>₱440</strong></li>
+            <li>Message/Note: <strong>“eBook purchase + your email”</strong></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2 class="small">2) Submit proof</h2>
+          <p>Open the Google Form to submit your <strong>name, email</strong>, and <strong>screenshot</strong> of the payment.</p>
+          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/1JnSTKUKh3QtJPPPUax3tog251j2V3rNqqVDr1Wlng94/edit?pli=1">Open Verification Form</a>
+          <p class="mini mt-12">Tip: Use the same email you want to receive the download link with.</p>
+        </div>
+      </div>
+
+      <div class="note">
+        <strong>Heads up:</strong> After you submit the form, you’ll receive the **Thank You** link via email once payment is verified. Keep an eye on your inbox/spam.
+      </div>
+      <div class="center mt-24">
+        <a class="btn btn-ghost" href="index.html">← Back to Home</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© <span id="year"></span> Boss Talk English • All rights reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
