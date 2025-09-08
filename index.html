@@ -9,6 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="favicon.ico">
+
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -25,8 +26,8 @@
   <header class="nav">
     <a class="logo" href="index.html">BossTalk<span>English</span></a>
     <nav class="nav-links">
-      <a href="index.html#benefits">Benefits</a>
-      <a href="index.html#inside">What’s Inside</a>
+      <a href="#benefits">Benefits</a>
+      <a href="#inside">What’s Inside</a>
       <a class="btn btn-ghost" href="checkout.html">Buy Now — ₱440</a>
     </nav>
     <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">◐</button>
@@ -71,6 +72,59 @@
           <p>Explained in plain English with Tagalog notes where it matters. Walang paulit-ulit.</p>
         </div>
       </div>
+    </section>
+
+    <!-- ===== FREE VALUE: Verb Forms + Tense Connection ===== -->
+    <section id="free-value" class="card glass">
+      <h2>Free Value: Verb Forms + 12 Tenses</h2>
+      <p class="lead">Master these 5 verb forms, then plug them into all 12 tenses.</p>
+
+      <div class="verbforms">
+        <div class="vf-head">Form</div>
+        <div class="vf-head">Example: <span class="mono">speak</span></div>
+
+        <div class="vf-row">Base Form</div>
+        <div class="vf-row mono">speak</div>
+
+        <div class="vf-row">Past Simple</div>
+        <div class="vf-row mono">spoke</div>
+
+        <div class="vf-row">Past Participle</div>
+        <div class="vf-row mono">spoken</div>
+
+        <div class="vf-row">Present Participle</div>
+        <div class="vf-row mono">speaking</div>
+
+        <div class="vf-row">3rd Person Singular</div>
+        <div class="vf-row mono">speaks</div>
+      </div>
+
+      <div class="tense-connection mt-16">
+        <h3>Tense Connection</h3>
+        <p>Verbs are the backbone of all 12 English tenses. Each tense uses a specific verb form:</p>
+        <ul>
+          <li><strong>Simple tenses:</strong> base or past form</li>
+          <li><strong>Continuous tenses:</strong> be + verb-ing</li>
+          <li><strong>Perfect tenses:</strong> have + past participle</li>
+          <li><strong>Perfect Continuous:</strong> have been + verb-ing</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 12 Tenses Viewer ===== -->
+    <section id="tenses" class="card glass">
+      <div class="tenses-header">
+        <h2>📘 Master the 12 English Tenses</h2>
+        <div class="tenses-ctrls">
+          <button class="btn-ghost" id="prevTense" aria-label="Previous">⟨</button>
+          <div class="tense-step"><span id="tenseIndex">1</span>/12</div>
+          <button class="btn-ghost" id="nextTense" aria-label="Next">⟩</button>
+        </div>
+      </div>
+
+      <div id="tensesStage" class="tenses-stage" aria-live="polite"></div>
+
+      <p class="mini center mt-12">Tip: Swipe on mobile • Use ← → keys on desktop</p>
     </section>
 
     <section id="inside" class="section">
